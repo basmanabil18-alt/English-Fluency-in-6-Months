@@ -1,0 +1,14 @@
+interface:
+  display_name: English Fluency in 6 Months - General Edition
+  short_description: Adaptive six-month English fluency coach for any learner
+  default_prompt: Use $english-fluency-6-months-general to start or resume my English
+    training.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: false
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

@@ -1,0 +1,7 @@
+# Optional consent-based daily reminders
+Offer scheduling only when relevant/requested. A reminder is distinct from learner progress tracking and does not assess automatically.
+1. Ask desired local time, timezone (confirm if unclear), start date, daily versus five training days, rest days, and reminder wording if needed; ask one unresolved question at a time.
+2. Obtain explicit activation consent; use an available scheduling/reminder tool for actual creation only if the user asks and all necessary information exists. No scheduling merely from design approval or installation.
+3. Use generic, private wording, e.g., "Time for English practice. Open your coach, resume your last checkpoint, complete today's practice and review, and record an assessment when due." Add a weekly review reminder only if requested, and include date/week/day only if available/authorized and not guessed. Do not include private identity, professional detail or scores in lock-screen notification.
+4. Report active schedule only after successful tool confirmation. Allow change/pause/delete on explicit request. Clarify actual delivery depends on platform settings. Never claim monitoring, automatic correction, missed-session tracking, notification delivery or updates without evidence.
+5. If no scheduling tool available, explain and offer a copyable calendar/reminder plan or recommend device reminders; do not create an inert button disguised as a working feature.
